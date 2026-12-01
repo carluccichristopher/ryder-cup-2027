@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-26T20:37:53+00:00",
-  "today": "2026-11-26",
-  "owgr_as_of": "2026-11-22",
+  "generated_at": "2026-12-01T00:31:00+00:00",
+  "today": "2026-12-01",
+  "owgr_as_of": "2026-11-29",
   "eu_points_as_of": "2026-09-20",
   "event": {
    "name": "The 46th Ryder Cup",
@@ -35,7 +35,7 @@
      "2026-08-27",
      "2027-08-22"
     ],
-    "fraction_complete": 0.2528,
+    "fraction_complete": 0.2667,
     "rules": "Single European points list from 27 Aug 2026 to 22 Aug 2027. Majors 5,000-point pools; PGA TOUR Signature/Players/Playoffs 3,000; Rolex Series and regular PGA TOUR 2,000; DP World Tour Back 9 1,500; Global Series 1,000. Leading six qualify; 6 captain's picks."
    }
   },
@@ -46,7 +46,7 @@
    "disclaimer": "Fan model for entertainment. Estimated points approximate the official schedules; probabilities are model opinion, not betting advice."
   },
   "data": {
-   "events_counted": 109,
+   "events_counted": 107,
    "manual_events_counted": 4,
    "fetch_sources": {
     "pga-net": 68
@@ -92,7 +92,7 @@
    "Sandy Scott",
    "Steven Fisk"
   ],
-  "runtime_seconds": 28.4,
+  "runtime_seconds": 25.7,
   "python": "3.11.18"
  },
  "players": {
@@ -104,10 +104,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9478.png",
     "country": "USA",
     "owgr_rank": 1,
-    "rating": -2.323,
+    "rating": -2.305,
     "prior": -2.15,
     "momentum": 0.0,
-    "n_events": 47,
+    "n_events": 45,
     "apps": 2,
     "liv": false,
     "note": "World No. 1; anchored the 2026 Presidents Cup comeback at Medinah",
@@ -119,9 +119,9 @@
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 4.1433,
+     "score": 4.1253,
      "components": {
-      "form": 2.323,
+      "form": 2.305,
       "rank": 2.15,
       "points": 0.0,
       "experience": 0.4,
@@ -138,11 +138,11 @@
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.04203,
-     "birdie": 0.3301,
-     "par": 0.50994,
-     "bogey": 0.09995,
-     "dbl": 0.01799
+     "eagle": 0.0418,
+     "birdie": 0.32932,
+     "par": 0.51041,
+     "bogey": 0.10037,
+     "dbl": 0.0181
     }
    },
    {
@@ -151,26 +151,26 @@
     "espn_id": "10140",
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10140.png",
     "country": "USA",
-    "owgr_rank": 9,
-    "rating": -1.095,
-    "prior": -1.07,
+    "owgr_rank": 8,
+    "rating": -1.116,
+    "prior": -1.14,
     "momentum": -1.799,
-    "n_events": 47,
+    "n_events": 45,
     "apps": 3,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.9844,
-    "p_auto": 0.1194,
-    "p_pick": 0.865,
+    "p_team": 0.9916,
+    "p_auto": 0.1275,
+    "p_pick": 0.8641,
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 2.5511,
+     "score": 2.6283,
      "components": {
-      "form": 1.095,
-      "rank": 1.07,
+      "form": 1.116,
+      "rank": 1.14,
       "points": 0.0,
       "experience": 0.6,
       "momentum": 1.5
@@ -186,11 +186,11 @@
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02615,
-     "birdie": 0.27718,
-     "par": 0.54169,
-     "bogey": 0.12905,
-     "dbl": 0.02592
+     "eagle": 0.02643,
+     "birdie": 0.27809,
+     "par": 0.54114,
+     "bogey": 0.12855,
+     "dbl": 0.02579
     }
    },
    {
@@ -200,24 +200,24 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10592.png",
     "country": "USA",
     "owgr_rank": 13,
-    "rating": -1.581,
+    "rating": -1.608,
     "prior": -0.88,
     "momentum": -0.049,
-    "n_events": 45,
+    "n_events": 43,
     "apps": 2,
     "liv": false,
     "note": "Foursomes-fit iron player",
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.9446,
-    "p_auto": 0.1098,
-    "p_pick": 0.8347,
+    "p_team": 0.9515,
+    "p_auto": 0.112,
+    "p_pick": 0.8395,
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 2.3998,
+     "score": 2.4267,
      "components": {
-      "form": 1.581,
+      "form": 1.608,
       "rank": 0.88,
       "points": 0.0,
       "experience": 0.4,
@@ -234,11 +234,11 @@
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.03244,
-     "birdie": 0.29813,
-     "par": 0.52912,
-     "bogey": 0.11753,
-     "dbl": 0.02278
+     "eagle": 0.03279,
+     "birdie": 0.29928,
+     "par": 0.52843,
+     "bogey": 0.11689,
+     "dbl": 0.02261
     }
    },
    {
@@ -248,24 +248,24 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4425906.png",
     "country": "USA",
     "owgr_rank": 4,
-    "rating": -1.096,
+    "rating": -1.087,
     "prior": -1.55,
     "momentum": 0.0,
-    "n_events": 47,
+    "n_events": 45,
     "apps": 0,
     "liv": false,
     "note": "Breakout 2026; 3 points at the Presidents Cup",
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.876,
-    "p_auto": 0.1066,
-    "p_pick": 0.7693,
+    "p_team": 0.8683,
+    "p_auto": 0.1062,
+    "p_pick": 0.7621,
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 2.3357,
+     "score": 2.3271,
      "components": {
-      "form": 1.096,
+      "form": 1.087,
       "rank": 1.55,
       "points": 0.0,
       "experience": 0.0,
@@ -282,59 +282,11 @@
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02616,
-     "birdie": 0.27721,
-     "par": 0.54168,
-     "bogey": 0.12904,
-     "dbl": 0.02592
-    }
-   },
-   {
-    "name": "Sam Burns",
-    "team": "USA",
-    "espn_id": "9938",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9938.png",
-    "country": "USA",
-    "owgr_rank": 10,
-    "rating": -1.208,
-    "prior": -1.0,
-    "momentum": 0.0,
-    "n_events": 47,
-    "apps": 1,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.6543,
-    "p_auto": 0.1001,
-    "p_pick": 0.5543,
-    "projected_auto": true,
-    "projected_pick": false,
-    "selection": {
-     "score": 2.0576,
-     "components": {
-      "form": 1.208,
-      "rank": 1.0,
-      "points": 0.0,
-      "experience": 0.2,
-      "momentum": -0.0
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.02761,
-     "birdie": 0.28203,
-     "par": 0.53878,
-     "bogey": 0.12638,
-     "dbl": 0.0252
+     "eagle": 0.02605,
+     "birdie": 0.27684,
+     "par": 0.5419,
+     "bogey": 0.12924,
+     "dbl": 0.02597
     }
    },
    {
@@ -343,313 +295,25 @@
     "espn_id": "10166",
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10166.png",
     "country": "USA",
-    "owgr_rank": 12,
-    "rating": -1.348,
-    "prior": -0.92,
+    "owgr_rank": 11,
+    "rating": -1.35,
+    "prior": -0.96,
     "momentum": 0.0,
-    "n_events": 55,
+    "n_events": 53,
     "apps": 0,
     "liv": false,
     "note": "Won the 2026 BMW PGA at Wentworth (no US points before 2027)",
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.635,
-    "p_auto": 0.0998,
-    "p_pick": 0.5353,
+    "p_team": 0.6725,
+    "p_auto": 0.0988,
+    "p_pick": 0.5737,
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 2.0837,
+     "score": 2.1177,
      "components": {
-      "form": 1.348,
-      "rank": 0.92,
-      "points": 0.0,
-      "experience": 0.0,
-      "momentum": -0.0
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.02942,
-     "birdie": 0.28806,
-     "par": 0.53516,
-     "bogey": 0.12306,
-     "dbl": 0.02429
-    }
-   },
-   {
-    "name": "Chris Gotterup",
-    "team": "USA",
-    "espn_id": "4690755",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4690755.png",
-    "country": "USA",
-    "owgr_rank": 7,
-    "rating": -0.997,
-    "prior": -1.21,
-    "momentum": 0.0,
-    "n_events": 53,
-    "apps": 0,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.4959,
-    "p_auto": 0.0939,
-    "p_pick": 0.402,
-    "projected_auto": false,
-    "projected_pick": true,
-    "selection": {
-     "score": 1.9651,
-     "components": {
-      "form": 0.997,
-      "rank": 1.21,
-      "points": 0.0,
-      "experience": 0.0,
-      "momentum": -0.0
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.02489,
-     "birdie": 0.27296,
-     "par": 0.54422,
-     "bogey": 0.13137,
-     "dbl": 0.02656
-    }
-   },
-   {
-    "name": "Jacob Bridgeman",
-    "team": "USA",
-    "espn_id": "5054388",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5054388.png",
-    "country": "USA",
-    "owgr_rank": 17,
-    "rating": -0.891,
-    "prior": -0.728,
-    "momentum": -2.5,
-    "n_events": 61,
-    "apps": 0,
-    "liv": false,
-    "note": "Breakout 2026",
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.4447,
-    "p_auto": 0.0982,
-    "p_pick": 0.3465,
-    "projected_auto": false,
-    "projected_pick": true,
-    "selection": {
-     "score": 1.9236,
-     "components": {
-      "form": 0.891,
-      "rank": 0.728,
-      "points": 0.0,
-      "experience": 0.0,
-      "momentum": 1.5
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.02352,
-     "birdie": 0.26839,
-     "par": 0.54696,
-     "bogey": 0.13388,
-     "dbl": 0.02724
-    }
-   },
-   {
-    "name": "Ben James",
-    "team": "USA",
-    "espn_id": "5077389",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5077389.png",
-    "country": "USA",
-    "owgr_rank": 54,
-    "rating": -1.355,
-    "prior": -0.148,
-    "momentum": -2.101,
-    "n_events": 28,
-    "apps": 0,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.4441,
-    "p_auto": 0.0982,
-    "p_pick": 0.3459,
-    "projected_auto": false,
-    "projected_pick": true,
-    "selection": {
-     "score": 1.923,
-     "components": {
-      "form": 1.355,
-      "rank": 0.148,
-      "points": 0.0,
-      "experience": 0.0,
-      "momentum": 1.5
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": false,
-    "hole_dist": {
-     "eagle": 0.02951,
-     "birdie": 0.28836,
-     "par": 0.53498,
-     "bogey": 0.1229,
-     "dbl": 0.02425
-    }
-   },
-   {
-    "name": "Patrick Reed",
-    "team": "USA",
-    "espn_id": "5579",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5579.png",
-    "country": "USA",
-    "owgr_rank": 33,
-    "rating": -1.061,
-    "prior": -0.384,
-    "momentum": 0.0,
-    "n_events": 10,
-    "apps": 5,
-    "liv": true,
-    "note": "LIV; captain's-pick case only",
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.2863,
-    "p_auto": 0.0935,
-    "p_pick": 0.1928,
-    "projected_auto": false,
-    "projected_pick": true,
-    "selection": {
-     "score": 1.6182,
-     "components": {
-      "form": 1.061,
-      "rank": 0.384,
-      "points": 0.0,
-      "experience": 1.0,
-      "momentum": -0.0
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.02571,
-     "birdie": 0.27571,
-     "par": 0.54257,
-     "bogey": 0.12986,
-     "dbl": 0.02614
-    }
-   },
-   {
-    "name": "Michael Brennan",
-    "team": "USA",
-    "espn_id": "4921329",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4921329.png",
-    "country": "USA",
-    "owgr_rank": 19,
-    "rating": -0.783,
-    "prior": -0.656,
-    "momentum": -1.73,
-    "n_events": 62,
-    "apps": 0,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.2689,
-    "p_auto": 0.0947,
-    "p_pick": 0.1742,
-    "projected_auto": false,
-    "projected_pick": true,
-    "selection": {
-     "score": 1.7574,
-     "components": {
-      "form": 0.783,
-      "rank": 0.656,
-      "points": 0.0,
-      "experience": 0.0,
-      "momentum": 1.5
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": false,
-    "hole_dist": {
-     "eagle": 0.02211,
-     "birdie": 0.26372,
-     "par": 0.54977,
-     "bogey": 0.13646,
-     "dbl": 0.02794
-    }
-   },
-   {
-    "name": "Russell Henley",
-    "team": "USA",
-    "espn_id": "5409",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5409.png",
-    "country": "USA",
-    "owgr_rank": 11,
-    "rating": -0.975,
-    "prior": -0.96,
-    "momentum": 0.0,
-    "n_events": 47,
-    "apps": 0,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.2639,
-    "p_auto": 0.0938,
-    "p_pick": 0.1701,
-    "projected_auto": false,
-    "projected_pick": true,
-    "selection": {
-     "score": 1.7434,
-     "components": {
-      "form": 0.975,
+      "form": 1.35,
       "rank": 0.96,
       "points": 0.0,
       "experience": 0.0,
@@ -666,11 +330,299 @@
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02461,
-     "birdie": 0.27203,
-     "par": 0.54478,
-     "bogey": 0.13189,
-     "dbl": 0.0267
+     "eagle": 0.02945,
+     "birdie": 0.28815,
+     "par": 0.53511,
+     "bogey": 0.12302,
+     "dbl": 0.02428
+    }
+   },
+   {
+    "name": "Sam Burns",
+    "team": "USA",
+    "espn_id": "9938",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9938.png",
+    "country": "USA",
+    "owgr_rank": 10,
+    "rating": -1.2,
+    "prior": -1.0,
+    "momentum": 0.0,
+    "n_events": 45,
+    "apps": 1,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.6393,
+    "p_auto": 0.0999,
+    "p_pick": 0.5394,
+    "projected_auto": true,
+    "projected_pick": false,
+    "selection": {
+     "score": 2.0502,
+     "components": {
+      "form": 1.2,
+      "rank": 1.0,
+      "points": 0.0,
+      "experience": 0.2,
+      "momentum": -0.0
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.02751,
+     "birdie": 0.28171,
+     "par": 0.53898,
+     "bogey": 0.12656,
+     "dbl": 0.02524
+    }
+   },
+   {
+    "name": "Chris Gotterup",
+    "team": "USA",
+    "espn_id": "4690755",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4690755.png",
+    "country": "USA",
+    "owgr_rank": 7,
+    "rating": -1.026,
+    "prior": -1.21,
+    "momentum": 0.0,
+    "n_events": 51,
+    "apps": 0,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.5232,
+    "p_auto": 0.0939,
+    "p_pick": 0.4293,
+    "projected_auto": false,
+    "projected_pick": true,
+    "selection": {
+     "score": 1.9936,
+     "components": {
+      "form": 1.026,
+      "rank": 1.21,
+      "points": 0.0,
+      "experience": 0.0,
+      "momentum": -0.0
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.02526,
+     "birdie": 0.27419,
+     "par": 0.54349,
+     "bogey": 0.1307,
+     "dbl": 0.02637
+    }
+   },
+   {
+    "name": "Jacob Bridgeman",
+    "team": "USA",
+    "espn_id": "5054388",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5054388.png",
+    "country": "USA",
+    "owgr_rank": 17,
+    "rating": -0.894,
+    "prior": -0.728,
+    "momentum": -2.299,
+    "n_events": 59,
+    "apps": 0,
+    "liv": false,
+    "note": "Breakout 2026",
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.4418,
+    "p_auto": 0.0982,
+    "p_pick": 0.3436,
+    "projected_auto": false,
+    "projected_pick": true,
+    "selection": {
+     "score": 1.9262,
+     "components": {
+      "form": 0.894,
+      "rank": 0.728,
+      "points": 0.0,
+      "experience": 0.0,
+      "momentum": 1.5
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.02355,
+     "birdie": 0.26851,
+     "par": 0.5469,
+     "bogey": 0.13382,
+     "dbl": 0.02722
+    }
+   },
+   {
+    "name": "Ben James",
+    "team": "USA",
+    "espn_id": "5077389",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5077389.png",
+    "country": "USA",
+    "owgr_rank": 54,
+    "rating": -1.351,
+    "prior": -0.148,
+    "momentum": -1.835,
+    "n_events": 28,
+    "apps": 0,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.4371,
+    "p_auto": 0.0979,
+    "p_pick": 0.3392,
+    "projected_auto": false,
+    "projected_pick": true,
+    "selection": {
+     "score": 1.9197,
+     "components": {
+      "form": 1.351,
+      "rank": 0.148,
+      "points": 0.0,
+      "experience": 0.0,
+      "momentum": 1.5
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": false,
+    "hole_dist": {
+     "eagle": 0.02947,
+     "birdie": 0.28822,
+     "par": 0.53507,
+     "bogey": 0.12298,
+     "dbl": 0.02427
+    }
+   },
+   {
+    "name": "Michael Brennan",
+    "team": "USA",
+    "espn_id": "4921329",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4921329.png",
+    "country": "USA",
+    "owgr_rank": 18,
+    "rating": -0.786,
+    "prior": -0.692,
+    "momentum": -1.73,
+    "n_events": 62,
+    "apps": 0,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.2917,
+    "p_auto": 0.0945,
+    "p_pick": 0.1971,
+    "projected_auto": false,
+    "projected_pick": true,
+    "selection": {
+     "score": 1.7893,
+     "components": {
+      "form": 0.786,
+      "rank": 0.692,
+      "points": 0.0,
+      "experience": 0.0,
+      "momentum": 1.5
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": false,
+    "hole_dist": {
+     "eagle": 0.02215,
+     "birdie": 0.26385,
+     "par": 0.54969,
+     "bogey": 0.13638,
+     "dbl": 0.02792
+    }
+   },
+   {
+    "name": "Patrick Reed",
+    "team": "USA",
+    "espn_id": "5579",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5579.png",
+    "country": "USA",
+    "owgr_rank": 32,
+    "rating": -1.061,
+    "prior": -0.396,
+    "momentum": 0.0,
+    "n_events": 10,
+    "apps": 5,
+    "liv": true,
+    "note": "LIV; captain's-pick case only",
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.2807,
+    "p_auto": 0.0898,
+    "p_pick": 0.1908,
+    "projected_auto": false,
+    "projected_pick": true,
+    "selection": {
+     "score": 1.6276,
+     "components": {
+      "form": 1.061,
+      "rank": 0.396,
+      "points": 0.0,
+      "experience": 1.0,
+      "momentum": -0.0
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.02571,
+     "birdie": 0.2757,
+     "par": 0.54258,
+     "bogey": 0.12986,
+     "dbl": 0.02614
     }
    },
    {
@@ -680,24 +632,24 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5076021.png",
     "country": "USA",
     "owgr_rank": 24,
-    "rating": -0.837,
+    "rating": -0.866,
     "prior": -0.54,
     "momentum": -1.991,
-    "n_events": 63,
+    "n_events": 61,
     "apps": 0,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.243,
-    "p_auto": 0.0915,
-    "p_pick": 0.1515,
+    "p_team": 0.2585,
+    "p_auto": 0.0912,
+    "p_pick": 0.1673,
     "projected_auto": false,
-    "projected_pick": false,
+    "projected_pick": true,
     "selection": {
-     "score": 1.7186,
+     "score": 1.7479,
      "components": {
-      "form": 0.837,
+      "form": 0.866,
       "rank": 0.54,
       "points": 0.0,
       "experience": 0.0,
@@ -714,11 +666,59 @@
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02281,
-     "birdie": 0.26604,
-     "par": 0.54837,
-     "bogey": 0.13518,
-     "dbl": 0.02759
+     "eagle": 0.02319,
+     "birdie": 0.26731,
+     "par": 0.54762,
+     "bogey": 0.13448,
+     "dbl": 0.0274
+    }
+   },
+   {
+    "name": "Russell Henley",
+    "team": "USA",
+    "espn_id": "5409",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5409.png",
+    "country": "USA",
+    "owgr_rank": 12,
+    "rating": -0.972,
+    "prior": -0.92,
+    "momentum": 0.0,
+    "n_events": 45,
+    "apps": 0,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.2324,
+    "p_auto": 0.0954,
+    "p_pick": 0.1371,
+    "projected_auto": false,
+    "projected_pick": false,
+    "selection": {
+     "score": 1.7077,
+     "components": {
+      "form": 0.972,
+      "rank": 0.92,
+      "points": 0.0,
+      "experience": 0.0,
+      "momentum": -0.0
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.02456,
+     "birdie": 0.27186,
+     "par": 0.54488,
+     "bogey": 0.13198,
+     "dbl": 0.02672
     }
    },
    {
@@ -727,170 +727,26 @@
     "espn_id": "5211425",
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5211425.png",
     "country": "USA",
-    "owgr_rank": 57,
-    "rating": -1.156,
-    "prior": -0.124,
-    "momentum": -1.714,
+    "owgr_rank": 56,
+    "rating": -1.154,
+    "prior": -0.132,
+    "momentum": -1.719,
     "n_events": 32,
     "apps": 0,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.2351,
-    "p_auto": 0.0952,
-    "p_pick": 0.1399,
+    "p_team": 0.2268,
+    "p_auto": 0.0908,
+    "p_pick": 0.1361,
     "projected_auto": false,
     "projected_pick": false,
     "selection": {
-     "score": 1.7054,
-     "components": {
-      "form": 1.156,
-      "rank": 0.124,
-      "points": 0.0,
-      "experience": 0.0,
-      "momentum": 1.5
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": false,
-    "hole_dist": {
-     "eagle": 0.02694,
-     "birdie": 0.27981,
-     "par": 0.54011,
-     "bogey": 0.1276,
-     "dbl": 0.02553
-    }
-   },
-   {
-    "name": "Wyndham Clark",
-    "team": "USA",
-    "espn_id": "11119",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11119.png",
-    "country": "USA",
-    "owgr_rank": 5,
-    "rating": -0.878,
-    "prior": -1.35,
-    "momentum": 1.82,
-    "n_events": 53,
-    "apps": 2,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.2166,
-    "p_auto": 0.0939,
-    "p_pick": 0.1227,
-    "projected_auto": false,
-    "projected_pick": false,
-    "selection": {
-     "score": 1.6077,
-     "components": {
-      "form": 0.878,
-      "rank": 1.35,
-      "points": 0.0,
-      "experience": 0.4,
-      "momentum": -1.5
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.02335,
-     "birdie": 0.26782,
-     "par": 0.54731,
-     "bogey": 0.1342,
-     "dbl": 0.02733
-    }
-   },
-   {
-    "name": "Ben Griffin",
-    "team": "USA",
-    "espn_id": "4404992",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4404992.png",
-    "country": "USA",
-    "owgr_rank": 26,
-    "rating": -0.785,
-    "prior": -0.5,
-    "momentum": -2.258,
-    "n_events": 61,
-    "apps": 0,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.1915,
-    "p_auto": 0.0931,
-    "p_pick": 0.0984,
-    "projected_auto": false,
-    "projected_pick": false,
-    "selection": {
-     "score": 1.6348,
-     "components": {
-      "form": 0.785,
-      "rank": 0.5,
-      "points": 0.0,
-      "experience": 0.0,
-      "momentum": 1.5
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 1.0,
-      "rank": 0.8,
-      "points": 0.1,
-      "experience": 0.25,
-      "momentum": 0.3
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.02214,
-     "birdie": 0.26381,
-     "par": 0.54971,
-     "bogey": 0.1364,
-     "dbl": 0.02793
-    }
-   },
-   {
-    "name": "Ben Kohles",
-    "team": "USA",
-    "espn_id": "6922",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/6922.png",
-    "country": "USA",
-    "owgr_rank": 68,
-    "rating": -1.154,
-    "prior": -0.036,
-    "momentum": -1.6,
-    "n_events": 48,
-    "apps": 0,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.1897,
-    "p_auto": 0.0951,
-    "p_pick": 0.0945,
-    "projected_auto": false,
-    "projected_pick": false,
-    "selection": {
-     "score": 1.633,
+     "score": 1.7098,
      "components": {
       "form": 1.154,
-      "rank": 0.036,
+      "rank": 0.132,
       "points": 0.0,
       "experience": 0.0,
       "momentum": 1.5
@@ -914,34 +770,34 @@
     }
    },
    {
-    "name": "Jackson Koivun",
+    "name": "Wyndham Clark",
     "team": "USA",
-    "espn_id": "5215013",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5215013.png",
+    "espn_id": "11119",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11119.png",
     "country": "USA",
-    "owgr_rank": 52,
-    "rating": -1.092,
-    "prior": -0.164,
-    "momentum": -1.085,
-    "n_events": 26,
-    "apps": 0,
+    "owgr_rank": 5,
+    "rating": -0.894,
+    "prior": -1.35,
+    "momentum": 1.82,
+    "n_events": 52,
+    "apps": 2,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.15,
-    "p_auto": 0.093,
-    "p_pick": 0.057,
+    "p_team": 0.2246,
+    "p_auto": 0.0935,
+    "p_pick": 0.1311,
     "projected_auto": false,
     "projected_pick": false,
     "selection": {
-     "score": 1.5492,
+     "score": 1.6241,
      "components": {
-      "form": 1.092,
-      "rank": 0.164,
+      "form": 0.894,
+      "rank": 1.35,
       "points": 0.0,
-      "experience": 0.0,
-      "momentum": 1.085
+      "experience": 0.4,
+      "momentum": -1.5
      },
      "points_share": 0.0,
      "weights": {
@@ -954,11 +810,155 @@
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02612,
-     "birdie": 0.27706,
-     "par": 0.54176,
-     "bogey": 0.12911,
-     "dbl": 0.02594
+     "eagle": 0.02356,
+     "birdie": 0.26852,
+     "par": 0.54689,
+     "bogey": 0.13381,
+     "dbl": 0.02722
+    }
+   },
+   {
+    "name": "Ben Kohles",
+    "team": "USA",
+    "espn_id": "6922",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/6922.png",
+    "country": "USA",
+    "owgr_rank": 67,
+    "rating": -1.153,
+    "prior": -0.044,
+    "momentum": -1.546,
+    "n_events": 48,
+    "apps": 0,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.1897,
+    "p_auto": 0.0953,
+    "p_pick": 0.0944,
+    "projected_auto": false,
+    "projected_pick": false,
+    "selection": {
+     "score": 1.638,
+     "components": {
+      "form": 1.153,
+      "rank": 0.044,
+      "points": 0.0,
+      "experience": 0.0,
+      "momentum": 1.5
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": false,
+    "hole_dist": {
+     "eagle": 0.0269,
+     "birdie": 0.27966,
+     "par": 0.5402,
+     "bogey": 0.12768,
+     "dbl": 0.02555
+    }
+   },
+   {
+    "name": "Ben Griffin",
+    "team": "USA",
+    "espn_id": "4404992",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4404992.png",
+    "country": "USA",
+    "owgr_rank": 26,
+    "rating": -0.778,
+    "prior": -0.5,
+    "momentum": -2.258,
+    "n_events": 59,
+    "apps": 0,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.1844,
+    "p_auto": 0.093,
+    "p_pick": 0.0915,
+    "projected_auto": false,
+    "projected_pick": false,
+    "selection": {
+     "score": 1.6282,
+     "components": {
+      "form": 0.778,
+      "rank": 0.5,
+      "points": 0.0,
+      "experience": 0.0,
+      "momentum": 1.5
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.02206,
+     "birdie": 0.26353,
+     "par": 0.54988,
+     "bogey": 0.13656,
+     "dbl": 0.02797
+    }
+   },
+   {
+    "name": "Patrick Cantlay",
+    "team": "USA",
+    "espn_id": "6007",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/6007.png",
+    "country": "USA",
+    "owgr_rank": 30,
+    "rating": -0.956,
+    "prior": -0.42,
+    "momentum": 0.0,
+    "n_events": 45,
+    "apps": 3,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.1477,
+    "p_auto": 0.0923,
+    "p_pick": 0.0554,
+    "projected_auto": false,
+    "projected_pick": false,
+    "selection": {
+     "score": 1.4416,
+     "components": {
+      "form": 0.956,
+      "rank": 0.42,
+      "points": 0.0,
+      "experience": 0.6,
+      "momentum": -0.0
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 1.0,
+      "rank": 0.8,
+      "points": 0.1,
+      "experience": 0.25,
+      "momentum": 0.3
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.02435,
+     "birdie": 0.27117,
+     "par": 0.5453,
+     "bogey": 0.13236,
+     "dbl": 0.02682
     }
    }
   ],
@@ -970,10 +970,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/3470.png",
     "country": "Northern Ireland",
     "owgr_rank": 2,
-    "rating": -1.347,
+    "rating": -1.351,
     "prior": -1.95,
     "momentum": 0.0,
-    "n_events": 32,
+    "n_events": 31,
     "apps": 8,
     "liv": false,
     "note": "Emotional cornerstone of an Irish Ryder Cup",
@@ -985,9 +985,9 @@
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 2.9738,
+     "score": 2.9646,
      "components": {
-      "form": 1.347,
+      "form": 1.351,
       "rank": 1.95,
       "points": 0.382,
       "experience": 1.0,
@@ -995,20 +995,20 @@
      },
      "points_share": 0.382,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02941,
-     "birdie": 0.28804,
-     "par": 0.53517,
-     "bogey": 0.12308,
-     "dbl": 0.02429
+     "eagle": 0.02946,
+     "birdie": 0.28819,
+     "par": 0.53509,
+     "bogey": 0.123,
+     "dbl": 0.02427
     }
    },
    {
@@ -1018,10 +1018,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9037.png",
     "country": "England",
     "owgr_rank": 3,
-    "rating": -1.149,
+    "rating": -1.162,
     "prior": -1.75,
     "momentum": 0.0,
-    "n_events": 43,
+    "n_events": 41,
     "apps": 4,
     "liv": false,
     "note": "Won the 2026 Open de France",
@@ -1033,9 +1033,9 @@
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 3.0058,
+     "score": 3.0257,
      "components": {
-      "form": 1.149,
+      "form": 1.162,
       "rank": 1.75,
       "points": 1.0,
       "experience": 0.8,
@@ -1043,68 +1043,20 @@
      },
      "points_share": 1.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02685,
-     "birdie": 0.2795,
-     "par": 0.5403,
-     "bogey": 0.12777,
-     "dbl": 0.02557
-    }
-   },
-   {
-    "name": "Tommy Fleetwood",
-    "team": "EUR",
-    "espn_id": "5539",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5539.png",
-    "country": "England",
-    "owgr_rank": 8,
-    "rating": -1.182,
-    "prior": -1.14,
-    "momentum": 0.0,
-    "n_events": 43,
-    "apps": 4,
-    "liv": false,
-    "note": "T4 at the 2026 Open",
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.9989,
-    "p_auto": 0.1058,
-    "p_pick": 0.893,
-    "projected_auto": false,
-    "projected_pick": true,
-    "selection": {
-     "score": 2.0008,
-     "components": {
-      "form": 1.182,
-      "rank": 1.14,
-      "points": 0.0,
-      "experience": 0.8,
-      "momentum": -0.0
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
-      "experience": 0.25,
-      "momentum": 0.262
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.02727,
-     "birdie": 0.28091,
-     "par": 0.53945,
-     "bogey": 0.127,
-     "dbl": 0.02536
+     "eagle": 0.02702,
+     "birdie": 0.28005,
+     "par": 0.53997,
+     "bogey": 0.12747,
+     "dbl": 0.02549
     }
    },
    {
@@ -1114,7 +1066,7 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9780.png",
     "country": "Spain",
     "owgr_rank": 6,
-    "rating": -1.065,
+    "rating": -1.066,
     "prior": -1.28,
     "momentum": 0.0,
     "n_events": 10,
@@ -1124,14 +1076,14 @@
     "points": 0.0,
     "points_source": "none",
     "p_team": 0.9987,
-    "p_auto": 0.1053,
-    "p_pick": 0.8934,
+    "p_auto": 0.1012,
+    "p_pick": 0.8975,
     "projected_auto": false,
     "projected_pick": true,
     "selection": {
-     "score": 1.9895,
+     "score": 1.9742,
      "components": {
-      "form": 1.065,
+      "form": 1.066,
       "rank": 1.28,
       "points": 0.0,
       "experience": 0.8,
@@ -1139,20 +1091,68 @@
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02576,
-     "birdie": 0.27586,
-     "par": 0.54248,
-     "bogey": 0.12977,
-     "dbl": 0.02612
+     "eagle": 0.02578,
+     "birdie": 0.27592,
+     "par": 0.54245,
+     "bogey": 0.12974,
+     "dbl": 0.02611
+    }
+   },
+   {
+    "name": "Tommy Fleetwood",
+    "team": "EUR",
+    "espn_id": "5539",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5539.png",
+    "country": "England",
+    "owgr_rank": 9,
+    "rating": -1.147,
+    "prior": -1.07,
+    "momentum": 0.0,
+    "n_events": 41,
+    "apps": 4,
+    "liv": false,
+    "note": "T4 at the 2026 Open",
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.9976,
+    "p_auto": 0.0912,
+    "p_pick": 0.9063,
+    "projected_auto": false,
+    "projected_pick": true,
+    "selection": {
+     "score": 1.9086,
+     "components": {
+      "form": 1.147,
+      "rank": 1.07,
+      "points": 0.0,
+      "experience": 0.8,
+      "momentum": -0.0
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
+      "experience": 0.25,
+      "momentum": 0.26
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.02683,
+     "birdie": 0.27943,
+     "par": 0.54034,
+     "bogey": 0.12782,
+     "dbl": 0.02559
     }
    },
    {
@@ -1162,7 +1162,7 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5553.png",
     "country": "England",
     "owgr_rank": 16,
-    "rating": -1.095,
+    "rating": -1.093,
     "prior": -0.764,
     "momentum": 0.0,
     "n_events": 10,
@@ -1171,15 +1171,15 @@
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.9793,
-    "p_auto": 0.0693,
-    "p_pick": 0.91,
+    "p_team": 0.9796,
+    "p_auto": 0.0672,
+    "p_pick": 0.9124,
     "projected_auto": false,
     "projected_pick": true,
     "selection": {
-     "score": 1.6756,
+     "score": 1.6611,
      "components": {
-      "form": 1.095,
+      "form": 1.093,
       "rank": 0.764,
       "points": 0.0,
       "experience": 0.8,
@@ -1187,20 +1187,20 @@
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02616,
-     "birdie": 0.27719,
-     "par": 0.54169,
-     "bogey": 0.12905,
-     "dbl": 0.02592
+     "eagle": 0.02613,
+     "birdie": 0.2771,
+     "par": 0.54174,
+     "bogey": 0.1291,
+     "dbl": 0.02594
     }
    },
    {
@@ -1209,46 +1209,46 @@
     "espn_id": "4587",
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4587.png",
     "country": "Ireland",
-    "owgr_rank": 42,
-    "rating": -0.481,
-    "prior": -0.276,
+    "owgr_rank": 43,
+    "rating": -0.501,
+    "prior": -0.264,
     "momentum": 0.0,
-    "n_events": 39,
+    "n_events": 37,
     "apps": 3,
     "liv": false,
     "note": "Won the 2026 Irish Open by a record 11 shots; leads the European points list",
     "points": 271.9,
     "points_source": "official",
-    "p_team": 0.8862,
-    "p_auto": 0.6937,
-    "p_pick": 0.1925,
+    "p_team": 0.9029,
+    "p_auto": 0.7049,
+    "p_pick": 0.198,
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 1.2196,
+     "score": 1.2459,
      "components": {
-      "form": 0.481,
-      "rank": 0.276,
+      "form": 0.501,
+      "rank": 0.264,
       "points": 0.731,
       "experience": 0.6,
       "momentum": -0.0
      },
      "points_share": 0.731,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.01821,
-     "birdie": 0.25071,
-     "par": 0.55757,
-     "bogey": 0.14361,
-     "dbl": 0.02989
+     "eagle": 0.01848,
+     "birdie": 0.25158,
+     "par": 0.55705,
+     "bogey": 0.14313,
+     "dbl": 0.02976
     }
    },
    {
@@ -1258,24 +1258,24 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4375972.png",
     "country": "Sweden",
     "owgr_rank": 21,
-    "rating": -1.054,
+    "rating": -1.042,
     "prior": -0.6,
     "momentum": 0.0,
-    "n_events": 45,
+    "n_events": 43,
     "apps": 2,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.8588,
-    "p_auto": 0.0624,
-    "p_pick": 0.7964,
+    "p_team": 0.8525,
+    "p_auto": 0.0608,
+    "p_pick": 0.7917,
     "projected_auto": false,
     "projected_pick": true,
     "selection": {
-     "score": 1.4311,
+     "score": 1.4092,
      "components": {
-      "form": 1.054,
+      "form": 1.042,
       "rank": 0.6,
       "points": 0.0,
       "experience": 0.4,
@@ -1283,20 +1283,20 @@
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02563,
-     "birdie": 0.27543,
-     "par": 0.54274,
-     "bogey": 0.13001,
-     "dbl": 0.02619
+     "eagle": 0.02547,
+     "birdie": 0.2749,
+     "par": 0.54306,
+     "bogey": 0.1303,
+     "dbl": 0.02626
     }
    },
    {
@@ -1306,24 +1306,24 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4364873.png",
     "country": "Norway",
     "owgr_rank": 14,
-    "rating": -0.698,
+    "rating": -0.69,
     "prior": -0.84,
     "momentum": 0.0,
-    "n_events": 43,
+    "n_events": 41,
     "apps": 2,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.7169,
-    "p_auto": 0.0609,
-    "p_pick": 0.656,
+    "p_team": 0.712,
+    "p_auto": 0.06,
+    "p_pick": 0.652,
     "projected_auto": false,
     "projected_pick": true,
     "selection": {
-     "score": 1.2738,
+     "score": 1.2564,
      "components": {
-      "form": 0.698,
+      "form": 0.69,
       "rank": 0.84,
       "points": 0.0,
       "experience": 0.4,
@@ -1331,68 +1331,20 @@
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.02102,
-     "birdie": 0.26007,
-     "par": 0.55196,
-     "bogey": 0.13846,
-     "dbl": 0.02849
-    }
-   },
-   {
-    "name": "Justin Rose",
-    "team": "EUR",
-    "espn_id": "569",
-    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/569.png",
-    "country": "England",
-    "owgr_rank": 18,
-    "rating": -0.526,
-    "prior": -0.692,
-    "momentum": 0.0,
-    "n_events": 41,
-    "apps": 6,
-    "liv": false,
-    "note": null,
-    "points": 0.0,
-    "points_source": "none",
-    "p_team": 0.6845,
-    "p_auto": 0.0578,
-    "p_pick": 0.6267,
-    "projected_auto": false,
-    "projected_pick": true,
-    "selection": {
-     "score": 1.1731,
-     "components": {
-      "form": 0.526,
-      "rank": 0.692,
-      "points": 0.0,
-      "experience": 1.0,
-      "momentum": -0.0
-     },
-     "points_share": 0.0,
-     "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
-      "experience": 0.25,
-      "momentum": 0.262
-     }
-    },
-    "seed": true,
-    "hole_dist": {
-     "eagle": 0.01879,
-     "birdie": 0.25264,
-     "par": 0.55641,
-     "bogey": 0.14255,
-     "dbl": 0.0296
+     "eagle": 0.02092,
+     "birdie": 0.25975,
+     "par": 0.55215,
+     "bogey": 0.13864,
+     "dbl": 0.02854
     }
    },
    {
@@ -1402,7 +1354,7 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/6970.png",
     "country": "England",
     "owgr_rank": 126,
-    "rating": 0.47,
+    "rating": 0.468,
     "prior": 0.294,
     "momentum": 0.0,
     "n_events": 2,
@@ -1411,15 +1363,15 @@
     "note": "Won the 2026 British Masters; 2nd on the European points list",
     "points": 265.7,
     "points_source": "official",
-    "p_team": 0.6704,
-    "p_auto": 0.6704,
+    "p_team": 0.6814,
+    "p_auto": 0.6814,
     "p_pick": 0.0,
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": -0.1606,
+     "score": -0.1323,
      "components": {
-      "form": -0.47,
+      "form": -0.468,
       "rank": -0.294,
       "points": 0.714,
       "experience": 0.0,
@@ -1427,20 +1379,68 @@
      },
      "points_share": 0.714,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.00592,
-     "birdie": 0.20974,
-     "par": 0.58215,
-     "bogey": 0.16614,
-     "dbl": 0.03604
+     "eagle": 0.00596,
+     "birdie": 0.20986,
+     "par": 0.58209,
+     "bogey": 0.16608,
+     "dbl": 0.03602
+    }
+   },
+   {
+    "name": "Justin Rose",
+    "team": "EUR",
+    "espn_id": "569",
+    "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/569.png",
+    "country": "England",
+    "owgr_rank": 19,
+    "rating": -0.516,
+    "prior": -0.656,
+    "momentum": 0.0,
+    "n_events": 39,
+    "apps": 6,
+    "liv": false,
+    "note": null,
+    "points": 0.0,
+    "points_source": "none",
+    "p_team": 0.6492,
+    "p_auto": 0.0572,
+    "p_pick": 0.592,
+    "projected_auto": false,
+    "projected_pick": true,
+    "selection": {
+     "score": 1.1329,
+     "components": {
+      "form": 0.516,
+      "rank": 0.656,
+      "points": 0.0,
+      "experience": 1.0,
+      "momentum": -0.0
+     },
+     "points_share": 0.0,
+     "weights": {
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
+      "experience": 0.25,
+      "momentum": 0.26
+     }
+    },
+    "seed": true,
+    "hole_dist": {
+     "eagle": 0.01867,
+     "birdie": 0.25224,
+     "par": 0.55665,
+     "bogey": 0.14277,
+     "dbl": 0.02966
     }
    },
    {
@@ -1449,9 +1449,9 @@
     "espn_id": "9506",
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/9506.png",
     "country": "England",
-    "owgr_rank": 62,
-    "rating": -0.744,
-    "prior": -0.084,
+    "owgr_rank": 61,
+    "rating": -0.743,
+    "prior": -0.092,
     "momentum": -1.549,
     "n_events": 54,
     "apps": 0,
@@ -1459,36 +1459,36 @@
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.412,
-    "p_auto": 0.0563,
-    "p_pick": 0.3556,
+    "p_team": 0.4252,
+    "p_auto": 0.056,
+    "p_pick": 0.3692,
     "projected_auto": false,
     "projected_pick": false,
     "selection": {
-     "score": 1.1076,
+     "score": 1.1041,
      "components": {
-      "form": 0.744,
-      "rank": 0.084,
+      "form": 0.743,
+      "rank": 0.092,
       "points": 0.0,
       "experience": 0.0,
       "momentum": 1.5
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
      "eagle": 0.02161,
-     "birdie": 0.26204,
-     "par": 0.55078,
-     "bogey": 0.13738,
-     "dbl": 0.02819
+     "birdie": 0.26202,
+     "par": 0.55079,
+     "bogey": 0.13739,
+     "dbl": 0.0282
     }
    },
    {
@@ -1497,9 +1497,9 @@
     "espn_id": "5217198",
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/5217198.png",
     "country": "Denmark",
-    "owgr_rank": 87,
-    "rating": -0.46,
-    "prior": 0.097,
+    "owgr_rank": 86,
+    "rating": -0.457,
+    "prior": 0.09,
     "momentum": 0.0,
     "n_events": 4,
     "apps": 0,
@@ -1507,36 +1507,36 @@
     "note": null,
     "points": 141.0,
     "points_source": "official",
-    "p_team": 0.313,
-    "p_auto": 0.2959,
-    "p_pick": 0.0172,
+    "p_team": 0.3218,
+    "p_auto": 0.3015,
+    "p_pick": 0.0203,
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": 0.583,
+     "score": 0.5936,
      "components": {
-      "form": 0.46,
-      "rank": -0.097,
+      "form": 0.457,
+      "rank": -0.09,
       "points": 0.379,
       "experience": 0.0,
       "momentum": -0.0
      },
      "points_share": 0.379,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.01795,
-     "birdie": 0.24983,
-     "par": 0.5581,
-     "bogey": 0.14409,
-     "dbl": 0.03003
+     "eagle": 0.01791,
+     "birdie": 0.2497,
+     "par": 0.55818,
+     "bogey": 0.14416,
+     "dbl": 0.03004
     }
    },
    {
@@ -1545,9 +1545,9 @@
     "espn_id": "7541",
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/7541.png",
     "country": "Spain",
-    "owgr_rank": 183,
-    "rating": 0.049,
-    "prior": 0.466,
+    "owgr_rank": 180,
+    "rating": 0.051,
+    "prior": 0.46,
     "momentum": 0.0,
     "n_events": 4,
     "apps": 0,
@@ -1555,36 +1555,36 @@
     "note": null,
     "points": 141.2,
     "points_source": "official",
-    "p_team": 0.2954,
-    "p_auto": 0.2954,
+    "p_team": 0.2989,
+    "p_auto": 0.2989,
     "p_pick": 0.0,
     "projected_auto": true,
     "projected_pick": false,
     "selection": {
-     "score": -0.1123,
+     "score": -0.0946,
      "components": {
-      "form": -0.049,
-      "rank": -0.466,
+      "form": -0.051,
+      "rank": -0.46,
       "points": 0.38,
       "experience": 0.0,
       "momentum": -0.0
      },
      "points_share": 0.38,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.01136,
-     "birdie": 0.22788,
-     "par": 0.57127,
-     "bogey": 0.15617,
-     "dbl": 0.03332
+     "eagle": 0.01134,
+     "birdie": 0.22782,
+     "par": 0.57131,
+     "bogey": 0.1562,
+     "dbl": 0.03333
     }
    },
    {
@@ -1594,7 +1594,7 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/7169.png",
     "country": "Spain",
     "owgr_rank": 120,
-    "rating": 0.477,
+    "rating": 0.474,
     "prior": 0.268,
     "momentum": 0.0,
     "n_events": 4,
@@ -1603,15 +1603,15 @@
     "note": null,
     "points": 135.6,
     "points_source": "official",
-    "p_team": 0.2819,
-    "p_auto": 0.2819,
+    "p_team": 0.2853,
+    "p_auto": 0.2853,
     "p_pick": 0.0,
     "projected_auto": false,
     "projected_pick": false,
     "selection": {
-     "score": -0.3699,
+     "score": -0.352,
      "components": {
-      "form": -0.477,
+      "form": -0.474,
       "rank": -0.268,
       "points": 0.365,
       "experience": 0.0,
@@ -1619,20 +1619,20 @@
      },
      "points_share": 0.365,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.00583,
-     "birdie": 0.20945,
-     "par": 0.58233,
-     "bogey": 0.1663,
-     "dbl": 0.03608
+     "eagle": 0.00587,
+     "birdie": 0.20956,
+     "par": 0.58227,
+     "bogey": 0.16624,
+     "dbl": 0.03607
     }
    },
    {
@@ -1642,24 +1642,24 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/11378.png",
     "country": "Scotland",
     "owgr_rank": 22,
-    "rating": -0.481,
+    "rating": -0.461,
     "prior": -0.58,
     "momentum": 0.0,
-    "n_events": 47,
+    "n_events": 45,
     "apps": 2,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.2731,
-    "p_auto": 0.0532,
-    "p_pick": 0.2199,
+    "p_team": 0.2596,
+    "p_auto": 0.0524,
+    "p_pick": 0.2072,
     "projected_auto": false,
     "projected_pick": false,
     "selection": {
-     "score": 0.91,
+     "score": 0.8844,
      "components": {
-      "form": 0.481,
+      "form": 0.461,
       "rank": 0.58,
       "points": 0.0,
       "experience": 0.4,
@@ -1667,20 +1667,20 @@
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.01822,
-     "birdie": 0.25074,
-     "par": 0.55756,
-     "bogey": 0.14359,
-     "dbl": 0.02989
+     "eagle": 0.01796,
+     "birdie": 0.24985,
+     "par": 0.55809,
+     "bogey": 0.14408,
+     "dbl": 0.03002
     }
    },
    {
@@ -1690,7 +1690,7 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/3832.png",
     "country": "Sweden",
     "owgr_rank": 25,
-    "rating": -0.487,
+    "rating": -0.488,
     "prior": -0.52,
     "momentum": 0.0,
     "n_events": 46,
@@ -1699,15 +1699,15 @@
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.1763,
-    "p_auto": 0.0581,
-    "p_pick": 0.1182,
+    "p_team": 0.1793,
+    "p_auto": 0.0575,
+    "p_pick": 0.1218,
     "projected_auto": false,
     "projected_pick": false,
     "selection": {
-     "score": 0.8257,
+     "score": 0.8188,
      "components": {
-      "form": 0.487,
+      "form": 0.488,
       "rank": 0.52,
       "points": 0.0,
       "experience": 0.2,
@@ -1715,17 +1715,17 @@
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
      "eagle": 0.0183,
-     "birdie": 0.251,
+     "birdie": 0.25101,
      "par": 0.5574,
      "bogey": 0.14345,
      "dbl": 0.02985
@@ -1738,24 +1738,24 @@
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/10906.png",
     "country": "England",
     "owgr_rank": 20,
-    "rating": -0.382,
+    "rating": -0.38,
     "prior": -0.62,
     "momentum": 0.0,
-    "n_events": 37,
+    "n_events": 36,
     "apps": 1,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.1676,
-    "p_auto": 0.0551,
-    "p_pick": 0.1125,
+    "p_team": 0.1683,
+    "p_auto": 0.0548,
+    "p_pick": 0.1135,
     "projected_auto": false,
     "projected_pick": false,
     "selection": {
-     "score": 0.7981,
+     "score": 0.7896,
      "components": {
-      "form": 0.382,
+      "form": 0.38,
       "rank": 0.62,
       "points": 0.0,
       "experience": 0.2,
@@ -1763,20 +1763,20 @@
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.01693,
-     "birdie": 0.24644,
-     "par": 0.56013,
-     "bogey": 0.14596,
-     "dbl": 0.03053
+     "eagle": 0.01691,
+     "birdie": 0.24638,
+     "par": 0.56017,
+     "bogey": 0.14599,
+     "dbl": 0.03054
     }
    },
    {
@@ -1785,46 +1785,46 @@
     "espn_id": "4589438",
     "headshot": "https://a.espncdn.com/i/headshots/golf/players/full/4589438.png",
     "country": "England",
-    "owgr_rank": 70,
-    "rating": -0.46,
-    "prior": -0.02,
+    "owgr_rank": 69,
+    "rating": -0.446,
+    "prior": -0.028,
     "momentum": -1.502,
-    "n_events": 59,
+    "n_events": 57,
     "apps": 0,
     "liv": false,
     "note": null,
     "points": 0.0,
     "points_source": "none",
-    "p_team": 0.1512,
-    "p_auto": 0.055,
-    "p_pick": 0.0961,
+    "p_team": 0.149,
+    "p_auto": 0.0544,
+    "p_pick": 0.0946,
     "projected_auto": false,
     "projected_pick": false,
     "selection": {
-     "score": 0.8141,
+     "score": 0.8009,
      "components": {
-      "form": 0.46,
-      "rank": 0.02,
+      "form": 0.446,
+      "rank": 0.028,
       "points": 0.0,
       "experience": 0.0,
       "momentum": 1.5
      },
      "points_share": 0.0,
      "weights": {
-      "form": 0.886,
-      "rank": 0.661,
-      "points": 0.631,
+      "form": 0.88,
+      "rank": 0.653,
+      "points": 0.66,
       "experience": 0.25,
-      "momentum": 0.262
+      "momentum": 0.26
      }
     },
     "seed": true,
     "hole_dist": {
-     "eagle": 0.01795,
-     "birdie": 0.24982,
-     "par": 0.55811,
-     "bogey": 0.1441,
-     "dbl": 0.03003
+     "eagle": 0.01777,
+     "birdie": 0.24922,
+     "par": 0.55847,
+     "bogey": 0.14443,
+     "dbl": 0.03012
     }
    }
   ]
@@ -1844,9 +1844,9 @@
     "Chris Gotterup",
     "Jacob Bridgeman",
     "Ben James",
-    "Patrick Reed",
     "Michael Brennan",
-    "Russell Henley"
+    "Patrick Reed",
+    "Ryan Gerard"
    ]
   },
   "EUR": {
@@ -1860,8 +1860,8 @@
     "Manuel Elvira"
    ],
    "projected_picks": [
-    "Tommy Fleetwood",
     "Jon Rahm",
+    "Tommy Fleetwood",
     "Tyrrell Hatton",
     "Ludvig \u00c5berg",
     "Viktor Hovland",
@@ -1880,9 +1880,9 @@
    "Chris Gotterup",
    "Jacob Bridgeman",
    "Ben James",
-   "Patrick Reed",
    "Michael Brennan",
-   "Russell Henley"
+   "Patrick Reed",
+   "Ryan Gerard"
   ],
   "eu": [
    "Matt Fitzpatrick",
@@ -1891,8 +1891,8 @@
    "Joe Dean",
    "Jacob Skov Olesen",
    "Manuel Elvira",
-   "Tommy Fleetwood",
    "Jon Rahm",
+   "Tommy Fleetwood",
    "Tyrrell Hatton",
    "Ludvig \u00c5berg",
    "Viktor Hovland",
@@ -1901,746 +1901,746 @@
   "cells": [
    [
     {
-     "w": 0.6743,
-     "x": 0.1101,
-     "l": 0.3257
+     "w": 0.674,
+     "x": 0.1108,
+     "l": 0.326
     },
     {
-     "w": 0.6547,
-     "x": 0.1099,
-     "l": 0.3453
+     "w": 0.65,
+     "x": 0.1116,
+     "l": 0.35
     },
     {
-     "w": 0.7547,
-     "x": 0.0942,
-     "l": 0.2453
+     "w": 0.7542,
+     "x": 0.0963,
+     "l": 0.2458
     },
     {
-     "w": 0.8528,
-     "x": 0.0652,
-     "l": 0.1472
+     "w": 0.8512,
+     "x": 0.0653,
+     "l": 0.1488
     },
     {
-     "w": 0.7607,
-     "x": 0.0943,
-     "l": 0.2393
+     "w": 0.7588,
+     "x": 0.0948,
+     "l": 0.2412
     },
     {
-     "w": 0.8214,
-     "x": 0.0734,
-     "l": 0.1786
+     "w": 0.8166,
+     "x": 0.0773,
+     "l": 0.1834
     },
     {
-     "w": 0.6767,
-     "x": 0.1082,
-     "l": 0.3233
+     "w": 0.6968,
+     "x": 0.1032,
+     "l": 0.3032
     },
     {
-     "w": 0.6854,
-     "x": 0.1072,
-     "l": 0.3146
+     "w": 0.6749,
+     "x": 0.1064,
+     "l": 0.3251
     },
     {
-     "w": 0.678,
-     "x": 0.1082,
-     "l": 0.322
-    },
-    {
-     "w": 0.6873,
+     "w": 0.6794,
      "x": 0.1075,
-     "l": 0.3127
+     "l": 0.3206
     },
     {
-     "w": 0.7352,
-     "x": 0.0936,
-     "l": 0.2648
+     "w": 0.6817,
+     "x": 0.1067,
+     "l": 0.3183
     },
     {
-     "w": 0.757,
-     "x": 0.0957,
-     "l": 0.243
+     "w": 0.7316,
+     "x": 0.0974,
+     "l": 0.2684
+    },
+    {
+     "w": 0.7508,
+     "x": 0.0953,
+     "l": 0.2492
     }
    ],
    [
     {
      "w": 0.4858,
-     "x": 0.1192,
+     "x": 0.1162,
      "l": 0.5142
     },
     {
-     "w": 0.4547,
-     "x": 0.1198,
-     "l": 0.5453
-    },
-    {
-     "w": 0.5939,
-     "x": 0.116,
-     "l": 0.4061
-    },
-    {
-     "w": 0.7309,
-     "x": 0.0983,
-     "l": 0.2691
-    },
-    {
-     "w": 0.6052,
-     "x": 0.1167,
-     "l": 0.3948
-    },
-    {
-     "w": 0.6723,
-     "x": 0.1038,
-     "l": 0.3277
-    },
-    {
-     "w": 0.4844,
-     "x": 0.1229,
-     "l": 0.5156
-    },
-    {
-     "w": 0.5085,
-     "x": 0.1204,
-     "l": 0.4915
-    },
-    {
-     "w": 0.4997,
-     "x": 0.1152,
-     "l": 0.5003
-    },
-    {
-     "w": 0.5138,
-     "x": 0.1212,
-     "l": 0.4862
-    },
-    {
-     "w": 0.556,
-     "x": 0.1126,
-     "l": 0.444
-    },
-    {
-     "w": 0.5757,
-     "x": 0.1108,
-     "l": 0.4243
-    }
-   ],
-   [
-    {
-     "w": 0.5657,
-     "x": 0.1209,
-     "l": 0.4343
-    },
-    {
-     "w": 0.5349,
-     "x": 0.1146,
-     "l": 0.4651
-    },
-    {
-     "w": 0.6607,
-     "x": 0.1103,
-     "l": 0.3393
-    },
-    {
-     "w": 0.7883,
-     "x": 0.0889,
-     "l": 0.2117
-    },
-    {
-     "w": 0.6611,
-     "x": 0.1117,
-     "l": 0.3389
-    },
-    {
-     "w": 0.7318,
-     "x": 0.0991,
-     "l": 0.2682
-    },
-    {
-     "w": 0.5657,
-     "x": 0.1113,
-     "l": 0.4343
-    },
-    {
-     "w": 0.5748,
-     "x": 0.1125,
-     "l": 0.4252
-    },
-    {
-     "w": 0.5763,
-     "x": 0.1185,
-     "l": 0.4237
-    },
-    {
-     "w": 0.5791,
-     "x": 0.1192,
-     "l": 0.4209
-    },
-    {
-     "w": 0.6258,
-     "x": 0.1122,
-     "l": 0.3742
-    },
-    {
-     "w": 0.66,
-     "x": 0.1137,
-     "l": 0.34
-    }
-   ],
-   [
-    {
-     "w": 0.4928,
-     "x": 0.1195,
-     "l": 0.5072
-    },
-    {
-     "w": 0.4652,
-     "x": 0.1169,
-     "l": 0.5348
-    },
-    {
-     "w": 0.5962,
-     "x": 0.1168,
-     "l": 0.4038
-    },
-    {
-     "w": 0.7245,
-     "x": 0.1006,
-     "l": 0.2755
-    },
-    {
-     "w": 0.5904,
-     "x": 0.1177,
-     "l": 0.4096
-    },
-    {
-     "w": 0.6729,
-     "x": 0.1069,
-     "l": 0.3271
-    },
-    {
-     "w": 0.4847,
-     "x": 0.1175,
-     "l": 0.5153
-    },
-    {
-     "w": 0.5072,
-     "x": 0.1181,
-     "l": 0.4928
-    },
-    {
-     "w": 0.5013,
-     "x": 0.1177,
-     "l": 0.4987
-    },
-    {
-     "w": 0.5106,
-     "x": 0.12,
-     "l": 0.4894
-    },
-    {
-     "w": 0.5583,
-     "x": 0.1192,
-     "l": 0.4417
-    },
-    {
-     "w": 0.5878,
-     "x": 0.1119,
-     "l": 0.4122
-    }
-   ],
-   [
-    {
-     "w": 0.5244,
-     "x": 0.1205,
-     "l": 0.4756
-    },
-    {
-     "w": 0.4887,
-     "x": 0.1202,
-     "l": 0.5113
-    },
-    {
-     "w": 0.6275,
-     "x": 0.1097,
-     "l": 0.3725
-    },
-    {
-     "w": 0.7646,
-     "x": 0.0902,
-     "l": 0.2354
-    },
-    {
-     "w": 0.6348,
-     "x": 0.1153,
-     "l": 0.3652
-    },
-    {
-     "w": 0.7037,
-     "x": 0.1052,
-     "l": 0.2963
-    },
-    {
-     "w": 0.5243,
-     "x": 0.1202,
-     "l": 0.4757
-    },
-    {
-     "w": 0.5415,
-     "x": 0.1187,
-     "l": 0.4585
-    },
-    {
-     "w": 0.5425,
-     "x": 0.1185,
-     "l": 0.4575
-    },
-    {
-     "w": 0.5453,
-     "x": 0.1212,
-     "l": 0.4547
-    },
-    {
-     "w": 0.5996,
-     "x": 0.1168,
-     "l": 0.4004
-    },
-    {
-     "w": 0.6229,
-     "x": 0.1125,
-     "l": 0.3771
-    }
-   ],
-   [
-    {
-     "w": 0.5062,
-     "x": 0.1154,
-     "l": 0.4938
-    },
-    {
-     "w": 0.4705,
-     "x": 0.1119,
-     "l": 0.5295
-    },
-    {
-     "w": 0.6016,
-     "x": 0.1139,
-     "l": 0.3984
-    },
-    {
-     "w": 0.7462,
-     "x": 0.0985,
-     "l": 0.2538
-    },
-    {
-     "w": 0.6127,
-     "x": 0.1156,
-     "l": 0.3873
-    },
-    {
-     "w": 0.6833,
-     "x": 0.1118,
-     "l": 0.3167
-    },
-    {
-     "w": 0.5062,
-     "x": 0.118,
-     "l": 0.4938
-    },
-    {
-     "w": 0.5194,
-     "x": 0.1222,
-     "l": 0.4806
-    },
-    {
-     "w": 0.5148,
-     "x": 0.1207,
-     "l": 0.4852
-    },
-    {
-     "w": 0.5222,
-     "x": 0.1177,
-     "l": 0.4778
-    },
-    {
-     "w": 0.5754,
-     "x": 0.1148,
-     "l": 0.4246
-    },
-    {
-     "w": 0.5986,
-     "x": 0.1128,
-     "l": 0.4014
-    }
-   ],
-   [
-    {
-     "w": 0.482,
-     "x": 0.1172,
-     "l": 0.518
-    },
-    {
-     "w": 0.4493,
-     "x": 0.1123,
-     "l": 0.5507
-    },
-    {
-     "w": 0.5811,
-     "x": 0.1182,
-     "l": 0.4189
-    },
-    {
-     "w": 0.7226,
-     "x": 0.1051,
-     "l": 0.2774
-    },
-    {
-     "w": 0.5896,
-     "x": 0.1197,
-     "l": 0.4104
-    },
-    {
-     "w": 0.6592,
-     "x": 0.1101,
-     "l": 0.3408
-    },
-    {
-     "w": 0.4743,
-     "x": 0.1128,
-     "l": 0.5257
-    },
-    {
-     "w": 0.4822,
-     "x": 0.1217,
-     "l": 0.5178
-    },
-    {
-     "w": 0.484,
-     "x": 0.1174,
-     "l": 0.516
-    },
-    {
-     "w": 0.4954,
-     "x": 0.1139,
-     "l": 0.5046
-    },
-    {
-     "w": 0.5507,
-     "x": 0.1177,
-     "l": 0.4493
-    },
-    {
-     "w": 0.5764,
-     "x": 0.1136,
-     "l": 0.4236
-    }
-   ],
-   [
-    {
-     "w": 0.4559,
-     "x": 0.1182,
-     "l": 0.5441
-    },
-    {
-     "w": 0.426,
-     "x": 0.118,
-     "l": 0.574
-    },
-    {
-     "w": 0.5583,
-     "x": 0.1145,
-     "l": 0.4417
-    },
-    {
-     "w": 0.7089,
-     "x": 0.1038,
-     "l": 0.2911
-    },
-    {
-     "w": 0.5659,
-     "x": 0.1221,
-     "l": 0.4341
-    },
-    {
-     "w": 0.6402,
-     "x": 0.1137,
-     "l": 0.3598
-    },
-    {
-     "w": 0.4486,
-     "x": 0.1215,
-     "l": 0.5514
-    },
-    {
-     "w": 0.4771,
-     "x": 0.1156,
-     "l": 0.5229
-    },
-    {
-     "w": 0.466,
-     "x": 0.1156,
-     "l": 0.534
-    },
-    {
-     "w": 0.4816,
-     "x": 0.1138,
-     "l": 0.5184
-    },
-    {
-     "w": 0.5282,
-     "x": 0.122,
-     "l": 0.4718
-    },
-    {
-     "w": 0.5593,
-     "x": 0.1163,
-     "l": 0.4407
-    }
-   ],
-   [
-    {
-     "w": 0.5297,
-     "x": 0.1205,
-     "l": 0.4703
-    },
-    {
-     "w": 0.5009,
-     "x": 0.1197,
-     "l": 0.4991
-    },
-    {
-     "w": 0.6329,
-     "x": 0.1068,
-     "l": 0.3671
-    },
-    {
-     "w": 0.7518,
-     "x": 0.0948,
-     "l": 0.2482
-    },
-    {
-     "w": 0.6283,
-     "x": 0.1133,
-     "l": 0.3717
-    },
-    {
-     "w": 0.7017,
-     "x": 0.1001,
-     "l": 0.2983
-    },
-    {
-     "w": 0.5258,
-     "x": 0.1178,
-     "l": 0.4742
-    },
-    {
-     "w": 0.5453,
-     "x": 0.1166,
-     "l": 0.4547
-    },
-    {
-     "w": 0.5269,
-     "x": 0.1214,
-     "l": 0.4731
-    },
-    {
-     "w": 0.5398,
-     "x": 0.1266,
-     "l": 0.4602
-    },
-    {
-     "w": 0.5951,
-     "x": 0.1168,
-     "l": 0.4049
-    },
-    {
-     "w": 0.621,
-     "x": 0.1178,
-     "l": 0.379
-    }
-   ],
-   [
-    {
-     "w": 0.4906,
-     "x": 0.1217,
-     "l": 0.5094
-    },
-    {
      "w": 0.4594,
-     "x": 0.1247,
+     "x": 0.1191,
      "l": 0.5406
     },
     {
-     "w": 0.5793,
-     "x": 0.119,
-     "l": 0.4207
+     "w": 0.5941,
+     "x": 0.1166,
+     "l": 0.4059
     },
     {
-     "w": 0.7266,
-     "x": 0.1005,
-     "l": 0.2734
+     "w": 0.7308,
+     "x": 0.1003,
+     "l": 0.2692
     },
     {
-     "w": 0.5908,
-     "x": 0.1126,
-     "l": 0.4092
-    },
-    {
-     "w": 0.6636,
-     "x": 0.1064,
-     "l": 0.3364
-    },
-    {
-     "w": 0.4796,
-     "x": 0.1193,
-     "l": 0.5204
-    },
-    {
-     "w": 0.5041,
-     "x": 0.1208,
-     "l": 0.4959
-    },
-    {
-     "w": 0.4952,
-     "x": 0.1218,
-     "l": 0.5048
-    },
-    {
-     "w": 0.5045,
-     "x": 0.1203,
-     "l": 0.4955
-    },
-    {
-     "w": 0.553,
-     "x": 0.1212,
-     "l": 0.447
-    },
-    {
-     "w": 0.5817,
-     "x": 0.1204,
-     "l": 0.4183
-    }
-   ],
-   [
-    {
-     "w": 0.4389,
-     "x": 0.122,
-     "l": 0.5611
-    },
-    {
-     "w": 0.4174,
-     "x": 0.1164,
-     "l": 0.5826
-    },
-    {
-     "w": 0.5507,
-     "x": 0.1173,
-     "l": 0.4493
-    },
-    {
-     "w": 0.6918,
-     "x": 0.1095,
-     "l": 0.3082
-    },
-    {
-     "w": 0.5467,
-     "x": 0.1194,
-     "l": 0.4533
-    },
-    {
-     "w": 0.6256,
-     "x": 0.1149,
-     "l": 0.3744
-    },
-    {
-     "w": 0.4321,
-     "x": 0.1129,
-     "l": 0.5679
-    },
-    {
-     "w": 0.4542,
-     "x": 0.1192,
-     "l": 0.5457
-    },
-    {
-     "w": 0.454,
-     "x": 0.1245,
-     "l": 0.546
-    },
-    {
-     "w": 0.4621,
-     "x": 0.1175,
-     "l": 0.5379
-    },
-    {
-     "w": 0.5078,
-     "x": 0.1182,
-     "l": 0.4922
-    },
-    {
-     "w": 0.5367,
-     "x": 0.1187,
-     "l": 0.4633
-    }
-   ],
-   [
-    {
-     "w": 0.4729,
-     "x": 0.1159,
-     "l": 0.5271
-    },
-    {
-     "w": 0.4462,
-     "x": 0.1162,
-     "l": 0.5537
-    },
-    {
-     "w": 0.5769,
+     "w": 0.6092,
      "x": 0.1142,
-     "l": 0.4231
+     "l": 0.3908
     },
     {
-     "w": 0.7105,
-     "x": 0.1068,
-     "l": 0.2895
+     "w": 0.682,
+     "x": 0.1047,
+     "l": 0.318
     },
     {
-     "w": 0.5768,
-     "x": 0.1155,
-     "l": 0.4232
+     "w": 0.5053,
+     "x": 0.1199,
+     "l": 0.4947
     },
     {
-     "w": 0.651,
-     "x": 0.114,
-     "l": 0.349
+     "w": 0.4964,
+     "x": 0.1209,
+     "l": 0.5036
     },
     {
-     "w": 0.464,
-     "x": 0.1189,
-     "l": 0.536
+     "w": 0.5037,
+     "x": 0.1165,
+     "l": 0.4963
     },
     {
-     "w": 0.4798,
+     "w": 0.5193,
+     "x": 0.1211,
+     "l": 0.4807
+    },
+    {
+     "w": 0.56,
      "x": 0.116,
-     "l": 0.5202
+     "l": 0.44
     },
     {
-     "w": 0.4831,
-     "x": 0.1157,
-     "l": 0.5169
+     "w": 0.5823,
+     "x": 0.1149,
+     "l": 0.4177
+    }
+   ],
+   [
+    {
+     "w": 0.5649,
+     "x": 0.1192,
+     "l": 0.4351
     },
     {
-     "w": 0.4832,
-     "x": 0.1214,
-     "l": 0.5168
+     "w": 0.5374,
+     "x": 0.1239,
+     "l": 0.4626
     },
     {
-     "w": 0.544,
+     "w": 0.6646,
+     "x": 0.1102,
+     "l": 0.3354
+    },
+    {
+     "w": 0.7913,
+     "x": 0.0882,
+     "l": 0.2087
+    },
+    {
+     "w": 0.6661,
+     "x": 0.1113,
+     "l": 0.3339
+    },
+    {
+     "w": 0.7369,
+     "x": 0.0981,
+     "l": 0.2631
+    },
+    {
+     "w": 0.5881,
+     "x": 0.1177,
+     "l": 0.4119
+    },
+    {
+     "w": 0.5715,
+     "x": 0.118,
+     "l": 0.4285
+    },
+    {
+     "w": 0.579,
+     "x": 0.1177,
+     "l": 0.421
+    },
+    {
+     "w": 0.5844,
+     "x": 0.1153,
+     "l": 0.4156
+    },
+    {
+     "w": 0.6315,
+     "x": 0.1123,
+     "l": 0.3685
+    },
+    {
+     "w": 0.6637,
+     "x": 0.1094,
+     "l": 0.3363
+    }
+   ],
+   [
+    {
+     "w": 0.4873,
+     "x": 0.1163,
+     "l": 0.5127
+    },
+    {
+     "w": 0.4598,
+     "x": 0.1152,
+     "l": 0.5402
+    },
+    {
+     "w": 0.5787,
+     "x": 0.1228,
+     "l": 0.4213
+    },
+    {
+     "w": 0.7245,
+     "x": 0.1,
+     "l": 0.2755
+    },
+    {
+     "w": 0.5918,
+     "x": 0.1193,
+     "l": 0.4082
+    },
+    {
+     "w": 0.6721,
+     "x": 0.1111,
+     "l": 0.3279
+    },
+    {
+     "w": 0.5002,
+     "x": 0.1237,
+     "l": 0.4998
+    },
+    {
+     "w": 0.4897,
      "x": 0.1175,
-     "l": 0.456
+     "l": 0.5103
+    },
+    {
+     "w": 0.498,
+     "x": 0.1177,
+     "l": 0.502
+    },
+    {
+     "w": 0.512,
+     "x": 0.1187,
+     "l": 0.488
+    },
+    {
+     "w": 0.5575,
+     "x": 0.1168,
+     "l": 0.4425
+    },
+    {
+     "w": 0.5867,
+     "x": 0.1219,
+     "l": 0.4133
+    }
+   ],
+   [
+    {
+     "w": 0.5219,
+     "x": 0.1242,
+     "l": 0.4781
+    },
+    {
+     "w": 0.4923,
+     "x": 0.1195,
+     "l": 0.5077
+    },
+    {
+     "w": 0.6237,
+     "x": 0.1126,
+     "l": 0.3763
+    },
+    {
+     "w": 0.7652,
+     "x": 0.09,
+     "l": 0.2348
+    },
+    {
+     "w": 0.6332,
+     "x": 0.1141,
+     "l": 0.3668
+    },
+    {
+     "w": 0.7021,
+     "x": 0.0998,
+     "l": 0.2979
+    },
+    {
+     "w": 0.5339,
+     "x": 0.1192,
+     "l": 0.4661
+    },
+    {
+     "w": 0.5292,
+     "x": 0.1172,
+     "l": 0.4708
+    },
+    {
+     "w": 0.5414,
+     "x": 0.1203,
+     "l": 0.4586
+    },
+    {
+     "w": 0.5469,
+     "x": 0.1205,
+     "l": 0.4531
+    },
+    {
+     "w": 0.6011,
+     "x": 0.1169,
+     "l": 0.3989
+    },
+    {
+     "w": 0.6259,
+     "x": 0.118,
+     "l": 0.3741
+    }
+   ],
+   [
+    {
+     "w": 0.4997,
+     "x": 0.1195,
+     "l": 0.5003
+    },
+    {
+     "w": 0.4743,
+     "x": 0.1205,
+     "l": 0.5257
+    },
+    {
+     "w": 0.6038,
+     "x": 0.1148,
+     "l": 0.3962
+    },
+    {
+     "w": 0.7532,
+     "x": 0.0981,
+     "l": 0.2468
+    },
+    {
+     "w": 0.6106,
+     "x": 0.1161,
+     "l": 0.3894
+    },
+    {
+     "w": 0.6823,
+     "x": 0.1035,
+     "l": 0.3177
+    },
+    {
+     "w": 0.5223,
+     "x": 0.1186,
+     "l": 0.4777
+    },
+    {
+     "w": 0.5024,
+     "x": 0.119,
+     "l": 0.4976
+    },
+    {
+     "w": 0.5107,
+     "x": 0.1223,
+     "l": 0.4893
+    },
+    {
+     "w": 0.5175,
+     "x": 0.1198,
+     "l": 0.4825
+    },
+    {
+     "w": 0.5748,
+     "x": 0.1192,
+     "l": 0.4252
+    },
+    {
+     "w": 0.6002,
+     "x": 0.1206,
+     "l": 0.3998
+    }
+   ],
+   [
+    {
+     "w": 0.4844,
+     "x": 0.1216,
+     "l": 0.5156
+    },
+    {
+     "w": 0.4537,
+     "x": 0.1175,
+     "l": 0.5463
+    },
+    {
+     "w": 0.5843,
+     "x": 0.1174,
+     "l": 0.4157
+    },
+    {
+     "w": 0.7211,
+     "x": 0.1013,
+     "l": 0.2789
+    },
+    {
+     "w": 0.5886,
+     "x": 0.1163,
+     "l": 0.4114
+    },
+    {
+     "w": 0.6663,
+     "x": 0.1094,
+     "l": 0.3337
+    },
+    {
+     "w": 0.4988,
+     "x": 0.1146,
+     "l": 0.5012
+    },
+    {
+     "w": 0.4813,
+     "x": 0.1177,
+     "l": 0.5187
+    },
+    {
+     "w": 0.4877,
+     "x": 0.1198,
+     "l": 0.5123
+    },
+    {
+     "w": 0.4993,
+     "x": 0.1134,
+     "l": 0.5007
+    },
+    {
+     "w": 0.5544,
+     "x": 0.1199,
+     "l": 0.4456
+    },
+    {
+     "w": 0.5815,
+     "x": 0.1158,
+     "l": 0.4185
+    }
+   ],
+   [
+    {
+     "w": 0.4557,
+     "x": 0.1168,
+     "l": 0.5443
+    },
+    {
+     "w": 0.4299,
+     "x": 0.1209,
+     "l": 0.5701
+    },
+    {
+     "w": 0.5588,
+     "x": 0.1138,
+     "l": 0.4412
+    },
+    {
+     "w": 0.704,
+     "x": 0.1074,
+     "l": 0.296
+    },
+    {
+     "w": 0.5687,
+     "x": 0.1182,
+     "l": 0.4313
+    },
+    {
+     "w": 0.642,
+     "x": 0.1172,
+     "l": 0.358
+    },
+    {
+     "w": 0.4647,
+     "x": 0.1174,
+     "l": 0.5353
+    },
+    {
+     "w": 0.4671,
+     "x": 0.1192,
+     "l": 0.5329
+    },
+    {
+     "w": 0.4669,
+     "x": 0.1163,
+     "l": 0.5331
+    },
+    {
+     "w": 0.4837,
+     "x": 0.1141,
+     "l": 0.5163
+    },
+    {
+     "w": 0.5376,
+     "x": 0.1201,
+     "l": 0.4624
     },
     {
      "w": 0.5637,
-     "x": 0.1192,
+     "x": 0.1197,
      "l": 0.4363
+    }
+   ],
+   [
+    {
+     "w": 0.527,
+     "x": 0.1176,
+     "l": 0.473
+    },
+    {
+     "w": 0.5008,
+     "x": 0.1201,
+     "l": 0.4992
+    },
+    {
+     "w": 0.6319,
+     "x": 0.1148,
+     "l": 0.3681
+    },
+    {
+     "w": 0.7572,
+     "x": 0.0943,
+     "l": 0.2428
+    },
+    {
+     "w": 0.6288,
+     "x": 0.1156,
+     "l": 0.3712
+    },
+    {
+     "w": 0.6983,
+     "x": 0.1029,
+     "l": 0.3017
+    },
+    {
+     "w": 0.5432,
+     "x": 0.1147,
+     "l": 0.4568
+    },
+    {
+     "w": 0.5305,
+     "x": 0.1156,
+     "l": 0.4695
+    },
+    {
+     "w": 0.537,
+     "x": 0.1178,
+     "l": 0.463
+    },
+    {
+     "w": 0.5438,
+     "x": 0.1191,
+     "l": 0.4562
+    },
+    {
+     "w": 0.5974,
+     "x": 0.1143,
+     "l": 0.4026
+    },
+    {
+     "w": 0.6169,
+     "x": 0.1183,
+     "l": 0.3831
+    }
+   ],
+   [
+    {
+     "w": 0.4411,
+     "x": 0.117,
+     "l": 0.5589
+    },
+    {
+     "w": 0.4102,
+     "x": 0.1174,
+     "l": 0.5898
+    },
+    {
+     "w": 0.5349,
+     "x": 0.1228,
+     "l": 0.4651
+    },
+    {
+     "w": 0.6835,
+     "x": 0.1087,
+     "l": 0.3165
+    },
+    {
+     "w": 0.5493,
+     "x": 0.1143,
+     "l": 0.4507
+    },
+    {
+     "w": 0.6288,
+     "x": 0.1122,
+     "l": 0.3712
+    },
+    {
+     "w": 0.4559,
+     "x": 0.1186,
+     "l": 0.5441
+    },
+    {
+     "w": 0.4507,
+     "x": 0.1194,
+     "l": 0.5493
+    },
+    {
+     "w": 0.4543,
+     "x": 0.1204,
+     "l": 0.5457
+    },
+    {
+     "w": 0.4666,
+     "x": 0.1171,
+     "l": 0.5334
+    },
+    {
+     "w": 0.5158,
+     "x": 0.1207,
+     "l": 0.4842
+    },
+    {
+     "w": 0.5384,
+     "x": 0.1191,
+     "l": 0.4616
+    }
+   ],
+   [
+    {
+     "w": 0.4811,
+     "x": 0.1173,
+     "l": 0.5189
+    },
+    {
+     "w": 0.4573,
+     "x": 0.1172,
+     "l": 0.5427
+    },
+    {
+     "w": 0.5853,
+     "x": 0.1134,
+     "l": 0.4147
+    },
+    {
+     "w": 0.7271,
+     "x": 0.1006,
+     "l": 0.2729
+    },
+    {
+     "w": 0.5892,
+     "x": 0.1151,
+     "l": 0.4108
+    },
+    {
+     "w": 0.6604,
+     "x": 0.1042,
+     "l": 0.3396
+    },
+    {
+     "w": 0.4953,
+     "x": 0.1227,
+     "l": 0.5047
+    },
+    {
+     "w": 0.4835,
+     "x": 0.117,
+     "l": 0.5165
+    },
+    {
+     "w": 0.4929,
+     "x": 0.1241,
+     "l": 0.5071
+    },
+    {
+     "w": 0.5075,
+     "x": 0.1187,
+     "l": 0.4925
+    },
+    {
+     "w": 0.5532,
+     "x": 0.1177,
+     "l": 0.4468
+    },
+    {
+     "w": 0.5782,
+     "x": 0.1139,
+     "l": 0.4218
+    }
+   ],
+   [
+    {
+     "w": 0.4514,
+     "x": 0.1208,
+     "l": 0.5486
+    },
+    {
+     "w": 0.4297,
+     "x": 0.1221,
+     "l": 0.5703
+    },
+    {
+     "w": 0.5622,
+     "x": 0.1192,
+     "l": 0.4378
+    },
+    {
+     "w": 0.6903,
+     "x": 0.1014,
+     "l": 0.3097
+    },
+    {
+     "w": 0.5618,
+     "x": 0.1163,
+     "l": 0.4382
+    },
+    {
+     "w": 0.6392,
+     "x": 0.1123,
+     "l": 0.3608
+    },
+    {
+     "w": 0.4631,
+     "x": 0.1174,
+     "l": 0.5369
+    },
+    {
+     "w": 0.4495,
+     "x": 0.1128,
+     "l": 0.5505
+    },
+    {
+     "w": 0.4635,
+     "x": 0.1232,
+     "l": 0.5365
+    },
+    {
+     "w": 0.4699,
+     "x": 0.1195,
+     "l": 0.5301
+    },
+    {
+     "w": 0.5292,
+     "x": 0.1163,
+     "l": 0.4708
+    },
+    {
+     "w": 0.5483,
+     "x": 0.1187,
+     "l": 0.4517
     }
    ]
   ]
@@ -2650,160 +2650,160 @@
    {
     "us": "Scottie Scheffler",
     "eu": "Rory McIlroy",
-    "p_us_win": 0.6546666666666666
+    "p_us_win": 0.65
    },
    {
     "us": "Xander Schauffele",
-    "eu": "Ludvig \u00c5berg",
-    "p_us_win": 0.51375
+    "eu": "Jacob Skov Olesen",
+    "p_us_win": 0.6091666666666666
    },
    {
     "us": "Collin Morikawa",
-    "eu": "Justin Rose",
-    "p_us_win": 0.66
+    "eu": "Jon Rahm",
+    "p_us_win": 0.5880833333333333
    },
    {
     "us": "Cameron Young",
     "eu": "Manuel Elvira",
-    "p_us_win": 0.6729166666666667
+    "p_us_win": 0.6720833333333334
    },
    {
     "us": "J.J. Spaun",
     "eu": "Tyrrell Hatton",
-    "p_us_win": 0.5425
+    "p_us_win": 0.5414166666666667
    },
    {
     "us": "Sam Burns",
-    "eu": "Tommy Fleetwood",
-    "p_us_win": 0.50625
+    "eu": "Joe Dean",
+    "p_us_win": 0.7531666666666667
    },
    {
     "us": "Chris Gotterup",
-    "eu": "Jacob Skov Olesen",
-    "p_us_win": 0.5895833333333333
+    "eu": "Matt Fitzpatrick",
+    "p_us_win": 0.48441666666666666
    },
    {
     "us": "Jacob Bridgeman",
-    "eu": "Joe Dean",
-    "p_us_win": 0.7089166666666666
+    "eu": "Justin Rose",
+    "p_us_win": 0.5636666666666666
    },
    {
     "us": "Ben James",
-    "eu": "Jon Rahm",
-    "p_us_win": 0.5453333333333333
-   },
-   {
-    "us": "Patrick Reed",
-    "eu": "Matt Fitzpatrick",
-    "p_us_win": 0.4905833333333333
+    "eu": "Shane Lowry",
+    "p_us_win": 0.6319166666666667
    },
    {
     "us": "Michael Brennan",
-    "eu": "Shane Lowry",
-    "p_us_win": 0.5506666666666666
+    "eu": "Tommy Fleetwood",
+    "p_us_win": 0.45066666666666666
    },
    {
-    "us": "Russell Henley",
+    "us": "Patrick Reed",
+    "eu": "Ludvig \u00c5berg",
+    "p_us_win": 0.5075
+   },
+   {
+    "us": "Ryan Gerard",
     "eu": "Viktor Hovland",
-    "p_us_win": 0.544
+    "p_us_win": 0.5291666666666667
    }
   ],
   "eu_board": [
    {
     "us": "Scottie Scheffler",
     "eu": "Joe Dean",
-    "p_us_win": 0.8528333333333333
+    "p_us_win": 0.8511666666666666
    },
    {
     "us": "Xander Schauffele",
     "eu": "Justin Rose",
-    "p_us_win": 0.5756666666666667
+    "p_us_win": 0.5823333333333334
    },
    {
     "us": "Collin Morikawa",
-    "eu": "Manuel Elvira",
-    "p_us_win": 0.7318333333333333
+    "eu": "Jacob Skov Olesen",
+    "p_us_win": 0.6660833333333334
    },
    {
     "us": "Cameron Young",
-    "eu": "Jacob Skov Olesen",
-    "p_us_win": 0.5904166666666667
+    "eu": "Shane Lowry",
+    "p_us_win": 0.57875
    },
    {
     "us": "J.J. Spaun",
     "eu": "Matt Fitzpatrick",
-    "p_us_win": 0.5244166666666666
+    "p_us_win": 0.5219166666666667
    },
    {
     "us": "Sam Burns",
-    "eu": "Rory McIlroy",
-    "p_us_win": 0.4705
+    "eu": "Ludvig \u00c5berg",
+    "p_us_win": 0.5175
    },
    {
     "us": "Chris Gotterup",
-    "eu": "Jon Rahm",
-    "p_us_win": 0.4821666666666667
+    "eu": "Tyrrell Hatton",
+    "p_us_win": 0.4876666666666667
    },
    {
     "us": "Jacob Bridgeman",
-    "eu": "Tommy Fleetwood",
-    "p_us_win": 0.44858333333333333
+    "eu": "Jon Rahm",
+    "p_us_win": 0.46475
    },
    {
     "us": "Ben James",
-    "eu": "Tyrrell Hatton",
-    "p_us_win": 0.5269166666666667
-   },
-   {
-    "us": "Patrick Reed",
-    "eu": "Shane Lowry",
-    "p_us_win": 0.5793333333333334
+    "eu": "Manuel Elvira",
+    "p_us_win": 0.6983333333333334
    },
    {
     "us": "Michael Brennan",
-    "eu": "Viktor Hovland",
-    "p_us_win": 0.5078333333333334
+    "eu": "Rory McIlroy",
+    "p_us_win": 0.4101666666666667
    },
    {
-    "us": "Russell Henley",
-    "eu": "Ludvig \u00c5berg",
-    "p_us_win": 0.4831666666666667
+    "us": "Patrick Reed",
+    "eu": "Viktor Hovland",
+    "p_us_win": 0.5531666666666667
+   },
+   {
+    "us": "Ryan Gerard",
+    "eu": "Tommy Fleetwood",
+    "p_us_win": 0.4495
    }
   ],
-  "us_board_expected_us_pts": 6.979166666666668,
-  "eu_board_expected_us_pts": 6.773666666666667,
+  "us_board_expected_us_pts": 6.981249999999999,
+  "eu_board_expected_us_pts": 6.781333333333334,
   "best_worst": [
    {
     "us": "Scottie Scheffler",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.8528333333333333
+     "p_us_win": 0.8511666666666666
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.6546666666666666
+     "p_us_win": 0.65
     }
    },
    {
     "us": "Xander Schauffele",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.7309166666666667
+     "p_us_win": 0.7308333333333333
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.45466666666666666
+     "p_us_win": 0.45941666666666664
     }
    },
    {
     "us": "Collin Morikawa",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.78825
+     "p_us_win": 0.79125
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.5349166666666667
+     "p_us_win": 0.5374166666666667
     }
    },
    {
@@ -2814,227 +2814,227 @@
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.46525
+     "p_us_win": 0.4598333333333333
     }
    },
    {
     "us": "J.J. Spaun",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.7645833333333333
+     "p_us_win": 0.76525
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.4886666666666667
+     "p_us_win": 0.49233333333333335
     }
    },
    {
     "us": "Sam Burns",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.7461666666666666
+     "p_us_win": 0.7531666666666667
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.4705
+     "p_us_win": 0.47425
     }
    },
    {
     "us": "Chris Gotterup",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.7225833333333334
+     "p_us_win": 0.7210833333333333
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.4493333333333333
+     "p_us_win": 0.45366666666666666
     }
    },
    {
     "us": "Jacob Bridgeman",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.7089166666666666
+     "p_us_win": 0.704
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.426
+     "p_us_win": 0.42991666666666667
     }
    },
    {
     "us": "Ben James",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.75175
+     "p_us_win": 0.7571666666666667
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.5009166666666667
-    }
-   },
-   {
-    "us": "Patrick Reed",
-    "best": {
-     "vs": "Joe Dean",
-     "p_us_win": 0.7265833333333334
-    },
-    "worst": {
-     "vs": "Rory McIlroy",
-     "p_us_win": 0.45941666666666664
+     "p_us_win": 0.5008333333333334
     }
    },
    {
     "us": "Michael Brennan",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.6918333333333333
+     "p_us_win": 0.6835
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.41741666666666666
+     "p_us_win": 0.4101666666666667
     }
    },
    {
-    "us": "Russell Henley",
+    "us": "Patrick Reed",
     "best": {
      "vs": "Joe Dean",
-     "p_us_win": 0.7105
+     "p_us_win": 0.7270833333333333
     },
     "worst": {
      "vs": "Rory McIlroy",
-     "p_us_win": 0.44625
+     "p_us_win": 0.4573333333333333
+    }
+   },
+   {
+    "us": "Ryan Gerard",
+    "best": {
+     "vs": "Joe Dean",
+     "p_us_win": 0.6903333333333334
+    },
+    "worst": {
+     "vs": "Rory McIlroy",
+     "p_us_win": 0.42966666666666664
     }
    },
    {
     "eu": "Matt Fitzpatrick",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.5610833333333334
+     "p_eu_win": 0.5589166666666667
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.32575
+     "p_eu_win": 0.32599999999999996
     }
    },
    {
     "eu": "Rory McIlroy",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.5825833333333333
+     "p_eu_win": 0.5898333333333333
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.3453333333333334
+     "p_eu_win": 0.35
     }
    },
    {
     "eu": "Shane Lowry",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.44933333333333336
+     "p_eu_win": 0.4650833333333333
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.2453333333333333
+     "p_eu_win": 0.24583333333333335
     }
    },
    {
     "eu": "Joe Dean",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.3081666666666667
+     "p_eu_win": 0.3165
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.14716666666666667
+     "p_eu_win": 0.14883333333333337
     }
    },
    {
     "eu": "Jacob Skov Olesen",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.45333333333333337
+     "p_eu_win": 0.45066666666666666
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.2393333333333333
+     "p_eu_win": 0.24116666666666664
     }
    },
    {
     "eu": "Manuel Elvira",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.3744166666666666
+     "p_eu_win": 0.37116666666666664
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.17858333333333332
-    }
-   },
-   {
-    "eu": "Tommy Fleetwood",
-    "best": {
-     "vs": "Michael Brennan",
-     "p_eu_win": 0.5679166666666666
-    },
-    "worst": {
-     "vs": "Scottie Scheffler",
-     "p_eu_win": 0.32333333333333336
+     "p_eu_win": 0.18341666666666667
     }
    },
    {
     "eu": "Jon Rahm",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.54575
+     "p_eu_win": 0.5440833333333333
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.3145833333333333
+     "p_eu_win": 0.3031666666666667
+    }
+   },
+   {
+    "eu": "Tommy Fleetwood",
+    "best": {
+     "vs": "Ryan Gerard",
+     "p_eu_win": 0.5505
+    },
+    "worst": {
+     "vs": "Scottie Scheffler",
+     "p_eu_win": 0.3250833333333333
     }
    },
    {
     "eu": "Tyrrell Hatton",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.546
+     "p_eu_win": 0.5456666666666667
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.32199999999999995
+     "p_eu_win": 0.32058333333333333
     }
    },
    {
     "eu": "Ludvig \u00c5berg",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.5379166666666666
+     "p_eu_win": 0.5334166666666667
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.31266666666666665
+     "p_eu_win": 0.31833333333333336
     }
    },
    {
     "eu": "Viktor Hovland",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.49216666666666664
+     "p_eu_win": 0.48416666666666663
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.26483333333333337
+     "p_eu_win": 0.26841666666666664
     }
    },
    {
     "eu": "Justin Rose",
     "best": {
      "vs": "Michael Brennan",
-     "p_eu_win": 0.4633333333333334
+     "p_eu_win": 0.46158333333333335
     },
     "worst": {
      "vs": "Scottie Scheffler",
-     "p_eu_win": 0.243
+     "p_eu_win": 0.24916666666666665
     }
    }
   ]
@@ -3047,28 +3047,28 @@
       "Scottie Scheffler",
       "Collin Morikawa"
      ],
-     "expected_points": 0.7395
+     "expected_points": 0.7335
     },
     {
      "players": [
       "J.J. Spaun",
-      "Sam Burns"
+      "Ben James"
      ],
-     "expected_points": 0.622
+     "expected_points": 0.6205
     },
     {
      "players": [
       "Xander Schauffele",
-      "Ben James"
+      "Sam Burns"
      ],
-     "expected_points": 0.6058333333333333
+     "expected_points": 0.5928333333333333
     },
     {
      "players": [
-      "Chris Gotterup",
+      "Cameron Young",
       "Patrick Reed"
      ],
-     "expected_points": 0.572
+     "expected_points": 0.5683333333333334
     }
    ],
    "foursomes": [
@@ -3077,28 +3077,28 @@
       "Scottie Scheffler",
       "Collin Morikawa"
      ],
-     "expected_points": 0.6836666666666666
+     "expected_points": 0.6816666666666666
     },
     {
      "players": [
       "J.J. Spaun",
       "Ben James"
      ],
-     "expected_points": 0.5948333333333333
-    },
-    {
-     "players": [
-      "Xander Schauffele",
-      "Sam Burns"
-     ],
-     "expected_points": 0.5775
+     "expected_points": 0.5941666666666666
     },
     {
      "players": [
       "Cameron Young",
-      "Patrick Reed"
+      "Sam Burns"
      ],
-     "expected_points": 0.5575
+     "expected_points": 0.5746666666666667
+    },
+    {
+     "players": [
+      "Xander Schauffele",
+      "Chris Gotterup"
+     ],
+     "expected_points": 0.5656666666666667
     }
    ]
   },
@@ -3109,28 +3109,28 @@
       "Matt Fitzpatrick",
       "Rory McIlroy"
      ],
-     "expected_points": 0.509
+     "expected_points": 0.5156666666666667
     },
     {
      "players": [
       "Tommy Fleetwood",
-      "Ludvig \u00c5berg"
+      "Tyrrell Hatton"
      ],
-     "expected_points": 0.48633333333333334
+     "expected_points": 0.4891666666666667
     },
     {
      "players": [
       "Jon Rahm",
-      "Tyrrell Hatton"
+      "Ludvig \u00c5berg"
      ],
-     "expected_points": 0.4786666666666667
+     "expected_points": 0.4666666666666667
     },
     {
      "players": [
       "Jacob Skov Olesen",
       "Viktor Hovland"
      ],
-     "expected_points": 0.3868333333333333
+     "expected_points": 0.38016666666666665
     }
    ],
    "foursomes": [
@@ -3139,59 +3139,59 @@
       "Rory McIlroy",
       "Tommy Fleetwood"
      ],
-     "expected_points": 0.5138333333333334
+     "expected_points": 0.5118333333333334
     },
     {
      "players": [
       "Matt Fitzpatrick",
       "Tyrrell Hatton"
      ],
-     "expected_points": 0.49266666666666664
+     "expected_points": 0.49333333333333335
     },
     {
      "players": [
       "Jon Rahm",
       "Ludvig \u00c5berg"
      ],
-     "expected_points": 0.4785
+     "expected_points": 0.4696666666666667
     },
     {
      "players": [
       "Jacob Skov Olesen",
       "Viktor Hovland"
      ],
-     "expected_points": 0.4093333333333333
+     "expected_points": 0.4075
     }
    ]
   }
  },
  "session": {
   "n": 10000,
-  "p_usa_win": 0.5691,
-  "p_europe_win": 0.2843,
-  "p_14_14": 0.1466,
-  "p_europe_retain": 0.4309,
+  "p_usa_win": 0.5714,
+  "p_europe_win": 0.2884,
+  "p_14_14": 0.1402,
+  "p_europe_retain": 0.4286,
   "median_us_points": 15.0,
-  "mean_us_points": 14.9368,
+  "mean_us_points": 14.9408,
   "us_points_dist": {
-   "7": 0.001,
-   "8": 0.0059,
-   "9": 0.0107,
-   "10": 0.0252,
-   "11": 0.0476,
-   "12": 0.0801,
-   "13": 0.1132,
-   "14": 0.1466,
-   "15": 0.1579,
-   "16": 0.138,
-   "17": 0.1123,
-   "18": 0.0786,
-   "19": 0.0452,
-   "20": 0.0231,
-   "21": 0.0094,
-   "22": 0.0029,
-   "23": 0.0011,
-   "24": 0.0006
+   "6": 0.0006,
+   "7": 0.0009,
+   "8": 0.0041,
+   "9": 0.0121,
+   "10": 0.0255,
+   "11": 0.0484,
+   "12": 0.0845,
+   "13": 0.1123,
+   "14": 0.1402,
+   "15": 0.1525,
+   "16": 0.1446,
+   "17": 0.1125,
+   "18": 0.0787,
+   "19": 0.0479,
+   "20": 0.0208,
+   "21": 0.0103,
+   "22": 0.0027,
+   "23": 0.0008
   }
  }
 }
